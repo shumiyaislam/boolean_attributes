@@ -1,0 +1,135 @@
+<!-- Save this as example.html and open in browser -->
+
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <title>Boolean attribute examples</title>
+</head>
+<body>
+
+<!-- 1. allowfullscreen (iframe) -->
+<iframe src="about:blank" width="300" height="150" allowfullscreen></iframe>
+
+<!-- 2. alpha (not standard for HTML elements; usually for SVG/other) -->
+
+<!-- 3. async (script) -->
+<script src="script.js" async></script>
+
+<!-- 4. autofocus (input) -->
+<input type="text" placeholder="" autofocus>
+
+<!-- 5. autoplay (audio/video) -->
+<video width="320" height="180" controls autoplay muted>
+  <source src="vedio/movie.mp4" type="video/mp4">
+</video>
+
+<!-- 6. checked (checkbox/radio) -->
+<label><input type="checkbox" checked></label>
+
+<!-- 7. controls (audio/video) -->
+<audio src="sample.mp3" controls></audio>
+
+<!-- 8. default (option inside datalist or track) -->
+<select>
+  <option>one</option>
+  <option selected>two (selected uses 'selected', not 'default')</option>
+</select>
+
+<!-- 9. defer (script) -->
+<script src="defer-script.js" defer></script>
+
+<!-- 10. disabled (form elements, buttons) -->
+<button disabled></button>
+
+<!-- 11. formnovalidate (submit button) -->
+<form action="#">
+  <input required placeholder="">
+  <button type="submit"></button>
+  <button type="submit" formnovalidate></button>
+</form>
+
+<!-- 12. inert (block interaction) -->
+<div inert>
+</div>
+
+<!-- 13. ismap (img) -->
+<img src="map.jpg" ismap alt="map">
+
+<!-- 14. itemscope (microdata) -->
+<div itemscope itemtype="http://schema.org/Person">
+  <span itemprop="name"></span>
+</div>
+
+<!-- 15. loop (audio/video) -->
+<audio src="sample.mp3" controls loop></audio>
+
+<!-- 16. multiple (file/select) -->
+<input type="file" multiple>
+<select multiple>
+  <option>one</option><option>two</option><option>three</option>
+</select>
+
+<!-- 17. muted (audio/video) -->
+<video src="sample.mp4" controls muted></video>
+
+<!-- 18. nomodule (script) -->
+<script src="legacy.js" nomodule></script>
+
+<!-- 19. novalidate (form) -->
+<form novalidate>
+  <input required placeholder="required">
+  <button type="submit"></button>
+</form>
+
+<!-- 20. open (details) -->
+<details open>
+  <summary></summary>
+</details>
+
+<!-- 21. playsinline (video,full-screen inline) -->
+<video src="sample.mp4" playsinline controls></video>
+
+<!-- 22. readonly (input/textarea) -->
+<input value="" readonly>
+
+<!-- 23. required (form input) -->
+<input type="email" required placeholder="email">
+
+<!-- 24. selected (option) -->
+<select>
+  <option>one</option>
+  <option selected>two</option>
+</select>
+
+<!-- 25. selected (option default selected) -->
+<select>
+  <option>Bangladesh</option>
+  <option selected>India</option>
+  <option>Nepal</option>
+</select>
+
+<!-- 26. shadowrootclonable -->
+<div shadowroot="open" shadowrootclonable>
+  Shadow root with clonable option.
+</div>
+
+<!-- 27. shadowrootcustomelementregistry -->
+<div shadowroot="open" shadowrootcustomelementregistry>
+  Shadow root using custom element registry.
+</div>
+
+<!-- 28. shadowrootdelegatesfocus -->
+<div shadowroot="open" shadowrootdelegatesfocus>
+  <input type="text" placeholder="Focus will delegate here">
+</div>
+
+<!-- 29. shadowrootserializable -->
+<div shadowroot="open" shadowrootserializable>
+  Serializable shadow root example.
+</div>
+
+
+
+</body>
+</html>
